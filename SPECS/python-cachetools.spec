@@ -1,7 +1,7 @@
 %global srcname cachetools
 
 Name:           python-%{srcname}
-Version:        4.2.2
+Version:        4.2.4
 Release:        1%{?dist}
 Summary:        Extensible memoizing collections and decorators
 
@@ -52,6 +52,18 @@ BuildRequires:  python3-setuptools
 
 
 %changelog
+* Thu Sep 30 2021 John Eckersberg <jeckersb@redhat.com> - 4.2.4-1
+- New upstream release 4.2.4 (rhbz#2009321)
+
+* Wed Sep 29 2021 John Eckersberg <jeckersb@redhat.com> - 4.2.3-1
+- New upstream release 4.2.3 (rhbz#2009071)
+
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 4.2.2-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Fri Jun 04 2021 Python Maint <python-maint@redhat.com> - 4.2.2-2
+- Rebuilt for Python 3.10
+
 * Wed Apr 28 2021 John Eckersberg <jeckersb@redhat.com> - 4.2.2-1
 - New upstream release 4.2.2 (rhbz#1954318)
 
