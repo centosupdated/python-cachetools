@@ -1,8 +1,8 @@
 %global srcname cachetools
 
 Name:           python-%{srcname}
-Version:        5.3.3
-Release:        1%{?dist}
+Version:        5.4.0
+Release:        2%{?dist}
 Summary:        Extensible memoizing collections and decorators
 
 License:        MIT
@@ -52,6 +52,15 @@ BuildRequires:  python3-setuptools
 
 
 %changelog
+* Fri Jul 19 2024 Fedora Release Engineering <releng@fedoraproject.org> - 5.4.0-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
+
+* Wed Jul 17 2024 John Eckersberg <jeckersb@redhat.com> - 5.4.0-1
+- New upstream release 5.4.0 (rhbz#2298007)
+
+* Fri Jun 07 2024 Python Maint <python-maint@redhat.com> - 5.3.3-2
+- Rebuilt for Python 3.13
+
 * Mon Feb 26 2024 John Eckersberg <jeckersb@redhat.com> - 5.3.3-1
 - New upstream release 5.3.3 (rhbz#2266169)
 
