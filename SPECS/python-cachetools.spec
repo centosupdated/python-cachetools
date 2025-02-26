@@ -1,6 +1,6 @@
 
 Name:           python-cachetools
-Version:        5.5.1
+Version:        5.5.2
 Release:        1%{?dist}
 Summary:        Extensible memoizing collections and decorators
 
@@ -54,6 +54,9 @@ Summary:        %{summary}
 %doc CHANGELOG.rst README.rst
 
 %changelog
+* Mon Feb 24 2025 John Eckersberg <jeckersb@redhat.com> - 5.5.2-1
+- New upstream release 5.5.2 (rhbz#2346922)
+
 * Thu Jan 23 2025 John Eckersberg <jeckersb@redhat.com> - 5.5.1-1
 - Update to 5.5.1 (#2306023)
 
